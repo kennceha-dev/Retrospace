@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Retrospace Home Portal</title>
+    <meta name="theme-color" content="#2c3639">
+    <link rel="manifest" href="/portal.webmanifest" crossorigin="use-credentials">
+    <link rel="apple-touch-icon" sizes="180x180" href="/icons/retrospace-180.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/icons/retrospace-192.png">
+    <link rel="stylesheet" href="/src/style.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="masthead">
+      <div class="frame masthead-inner">
+        <span class="brand"><span class="brand-mark" aria-hidden="true"></span>Retrospace</span>
+        <nav aria-label="Dashboard sections">
+          <a href="#storage">Storage</a>
+          <a href="#account">Account</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="frame" tabindex="-1">
+      <h1>Home portal</h1>
+      <div class="dashboard">
+        <section class="storage" id="storage" aria-labelledby="storage-title" tabindex="-1">
+          <p class="category">Network storage</p>
+          <h2 id="storage-title">Household files</h2>
+          <p>Open File Browser to manage your documents and photos on the household NAS.</p>
+          <dl class="locations">
+            <div><dt>Documents</dt><dd>Dokumen Penting</dd></div>
+            <div><dt>Photos</dt><dd>Foto</dd></div>
+          </dl>
+          <a class="primary-link" href="/files/">Open File Browser <span aria-hidden="true">→</span></a>
+        </section>
+
+        <section class="account" id="account" aria-labelledby="account-title" tabindex="-1">
+          <h2 id="account-title">Account</h2>
+          <div role="status" data-account-state="empty">
+            <p class="state-empty">Account details are unavailable.</p>
+            <p class="state-loading">Loading account details…</p>
+            <p class="state-error">Account details could not be loaded.</p>
+          </div>
+          <button type="button" disabled>Sign out</button>
+        </section>
+      </div>
+      <details class="install-guide">
+        <summary>Add to home screen</summary>
+        <p>Start from the portal home page while connected to the private network. Opening it from your home screen also requires a connection.</p>
+        <dl>
+          <dt>Android · Chrome</dt>
+          <dd>Open the Chrome menu and choose <strong>Install and create shortcut</strong> or <strong>Add to Home screen</strong>, then <strong>Install</strong> if offered.</dd>
+          <dt>iPhone · Safari</dt>
+          <dd>Tap <strong>Share</strong> (in the page menu on some layouts), then <strong>Add to Home Screen</strong>. Enable <strong>Open as Web App</strong> if shown and tap <strong>Add</strong>.</dd>
+        </dl>
+      </details>
+    </main>
+  </body>
+</html>

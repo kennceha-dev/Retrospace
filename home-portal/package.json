@@ -1,0 +1,24 @@
+{
+  "name": "retrospace-home-portal",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "dev": "vite",
+    "lint": "html-validate index.html",
+    "typecheck": "tsc --noEmit",
+    "build": "npm run typecheck && vite build",
+    "preview": "vite preview",
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.65.2",
+    "html-validate": "11.27.0",
+    "typescript": "7.0.2",
+    "vite": "8.4.2"
+  }
+}

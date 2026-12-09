@@ -1,0 +1,11 @@
+node_modules
+dist
+.cache
+playwright-report
+test-results
+coverage
+tests
+playwright.config.mjs
+.git
+.env*
+*.log
